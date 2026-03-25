@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ticket</title>
+</head>
+<body style="font-family: Arial; padding: 20px;">
+
+<h2>Train Ticket</h2>
+
+<hr>
+
+<h3>Booking Details</h3>
+<p>PNR: {{passengers.[0].pnr_number}}</p>
+<p>Booking ID: {{booking.booking_id}}</p>
+<p>Status: {{booking.booking_status}}</p>
+<p>Total Amount: ₹{{booking.total_amount}}</p>
+
+<hr>
+
+<h3>Journey</h3>
+<p>{{journey.from_station}} → {{journey.to_station}}</p>
+<p>Date: {{journey.date}}</p>
+
+<hr>
+
+<h3>Train</h3>
+<p>Train No: {{train.train_number}}</p>
+<p>Train Name: {{train.train_name}}</p>
+
+<hr>
+
+<h3>Passengers</h3>
+
+<table border="1" cellpadding="8" cellspacing="0">
+<tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Seat</th>
+    <th>Coach</th>
+</tr>
+
+{{#each passengers}}
+<tr>
+    <td>{{this.name}}</td>
+    <td>{{this.age}}</td>
+    <td>{{this.seat_number}}</td>
+    <td>{{this.coach_number}}</td>
+</tr>
+{{/each}}
+
+</table>
+
+<hr>
+
+<p>Email: {{user.email}}</p>
+<p>Phone: {{user.phone}}</p>
+
+<hr>
+
+<p>Have a safe journey</p>
+
+</body>
+</html>
